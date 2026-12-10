@@ -2,10 +2,10 @@
 
 import PackageDescription
 
-let designSystemVersionRange: Range<Version> = "1.0.4"..<"2.0.0"
-let banubaUtilsVersion: Version = "1.55.2"
-let banubaCoreVersion: Version = "1.55.2"
-let banubaLicenseServicingVersion: Version = "1.55.2"
+let designSystemVersionRange: Range<Version> = "1.0.5"..<"2.0.0"
+let banubaUtilsVersion: Version = "1.55.3"
+let banubaCoreVersion: Version = "1.55.3"
+let banubaLicenseServicingVersion: Version = "1.55.3"
 
 let package = Package(
   name: "BanubaVideoEditorSDK",
@@ -45,8 +45,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "BanubaVideoEditorSDK",
-      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaVideoEditorSDK/1.55.2/BanubaVideoEditorSDK-1.55.2.xcframework.zip",
-      checksum: "83b96a32990f145390b38ea86c374583c1b36f7e10d082c5f2db4c9009575109"
+      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaVideoEditorSDK/1.55.3/BanubaVideoEditorSDK-1.55.3.xcframework.zip",
+      checksum: "20a482bea9a69863083345639aff41e8d14142b41ae7466a599a9e787babde91"
     )
   ]
 )
